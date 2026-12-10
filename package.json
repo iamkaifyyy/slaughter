@@ -1,0 +1,35 @@
+{
+  "name": "slaughter",
+  "version": "0.1.0",
+  "description": "A local port manager for detecting and terminating processes occupying development ports.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "slaughter": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.js"
+  },
+  "keywords": [
+    "port",
+    "port-manager",
+    "kill-port",
+    "port-killer",
+    "localhost",
+    "development",
+    "developer-tools",
+    "macos"
+  ],
+  "author": "kaify",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.8.0"
+  }
+}
