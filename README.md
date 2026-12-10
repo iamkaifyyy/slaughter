@@ -1,6 +1,6 @@
 # Slaughter
 
-> **Status: Work in Progress** — Core port scanning, process classification, safe termination, and interactive CLI are implemented; the project is still under active development.
+> **Status: phase 1 completed** — Core port scanning, process classification, safe termination, and interactive CLI are implemented; the project is still under active development.
 
 A local port manager for detecting and safely terminating processes occupying development ports.
 
